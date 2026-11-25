@@ -98,6 +98,7 @@ claims authorship of the engineering.
 | [E. Method log](appendix/E-method-log.md) | How this was produced: the commands, every mistake, what was efficient, what was refused |
 | [F. The axis ledger](appendix/F-axis-ledger.md) | The 22 axes against their own bars: 11 carry a verdict, 11 do not |
 | [G. The budget file](appendix/G-budget.md) | The thresholds seven bars compare against: two set, five naming the measurement that would set them |
+| [H. Case: from a store review to a measured change](appendix/H-case-han-script-detection.md) | A user request about Han-script lines, followed through to counts, controls and limits (2026-11-25) |
 
 ## Start here if you are continuing this work
 
